@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rakshita R Naik | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #0f172a;
+      --bg-light: #111827;
+      --card: #1f2933;
+      --accent: #38bdf8;
+      --text-main: #e5e7eb;
+      --text-muted: #9ca3af;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+    body { background: linear-gradient(120deg, var(--bg-dark), var(--bg-light)); color: var(--text-main); overflow-x: hidden; }
+
+    section { padding: 80px 10%; opacity: 0; transform: translateY(40px); transition: all 0.8s ease; }
+    section.show { opacity: 1; transform: translateY(0); }
+
+    h1, h2, h3 { color: #fff; }
+
+    h2 { font-size: 2.2rem; margin-bottom: 30px; position: relative; }
+    h2::after {
+      content: "";
+      width: 60px;
+      height: 4px;
+      background: var(--accent);
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      opacity: 1;
+      transform: none;
+    }
+
+    .hero-text h1 { font-size: 3.2rem; }
+    .hero-text span { color: var(--accent); }
+    .hero-text p { margin: 20px 0; color: var(--text-muted); max-width: 600px; }
+
+    .typing { color: var(--accent); font-weight: 500; }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      border-radius: 30px;
+      background: var(--accent);
+      color: #000;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .btn:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(56,189,248,0.4); }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      transition: transform 0.4s ease, box-shadow 0.4s ease, border 0.4s ease;
+      border: 1px solid transparent;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 25px 50px rgba(0,0,0,0.6);
+      border: 1px solid var(--accent);
+    }
+
+    .card h3 { margin-bottom: 10px; color: var(--accent); }
+    .card p { color: var(--text-muted); font-size: 0.95rem; }
+
+    .skills span {
+      display: inline-block;
+      padding: 8px 14px;
+      margin: 6px;
+      background: #020617;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      border: 1px solid #1e293b;
+      transition: all 0.3s ease;
+    }
+
+    .skills span:hover {
+      background: var(--accent);
+      color: #000;
+      transform: translateY(-4px);
+    }
+
+    .timeline {
+      border-left: 3px solid var(--accent);
+      padding-left: 30px;
+    }
+
+    .timeline-item { margin-bottom: 30px; }
+    .timeline-item h3 { color: var(--accent); }
+    .timeline-item span { color: var(--text-muted); font-size: 0.9rem; }
+
+    footer {
+      background: #020617;
+      text-align: center;
+      padding: 30px 10%;
+      color: var(--text-muted);
+    }
+
+    footer a { color: var(--accent); text-decoration: none; }
+
+    @media(max-width: 900px) {
+      .hero { flex-direction: column; text-align: center; }
+      .hero-text h1 { font-size: 2.5rem; }
+      h2::after { left: 50%; transform: translateX(-50%); }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="hero-text">
+      <a href="#" download class="btn" style="margin-bottom:20px;">Download Resume</a>
+      <h1>Rakshita <span>R Naik</span></h1>
+      <h3 class="typing" id="typing"></h3>
+      <p>
+        Motivated MCA student with hands-on experience in web development and data-driven systems.
+        Passionate about building scalable, user-centric applications that solve real-world problems.
+      </p>
+      <a href="mailto:rakshitarnaik.cbs@gmail.com" class="btn">Contact Me</a>
+      <div style="margin-top:20px; font-size:1.4rem;">
+        <a href="https://www.linkedin.com/in/rakshita-naik-4ba074345" target="_blank" title="LinkedIn" style="margin-right:15px; color:var(--accent);">🔗</a>
+        <a href="https://github.com/RakshitaNaik25" target="_blank" title="GitHub" style="margin-right:15px; color:var(--accent);">🐙</a>
+        <a href="#" title="Instagram" style="color:var(--accent);">📸</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>About Me</h2>
+    <p style="max-width: 900px; color: var(--text-muted); line-height:1.8;">
+      I am a passionate MCA student with a strong interest in building scalable, efficient, and user-friendly web applications.
+      My academic journey and hands-on projects have helped me gain practical exposure to full stack development,
+      cloud platforms, and modern UI/UX principles.
+    </p>
+    <p style="max-width: 900px; margin-top:15px; color: var(--text-muted); line-height:1.8;">
+      I enjoy transforming real-world problems into digital solutions — whether it is reducing food wastage through
+      automation (Vote2Dine) or simplifying micro-business operations using intuitive dashboards (SETU).
+      I am always eager to learn, collaborate, and grow as a software professional.
+    </p>
+  </section>
+
+  <section>
+    <h2>What I Build</h2>
+    <p style="max-width: 850px; margin-bottom:30px; color: var(--text-muted); line-height:1.7;">
+      My projects focus on solving practical problems using clean design, efficient logic,
+      and scalable architecture. I prioritize usability, performance, and maintainability
+      while building applications.
+    </p>
+    <h2>Projects</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>Vote2Dine</h3>
+        <p>
+          A web-based food count management system for academic institutions that automates daily
+          breakfast and lunch submissions, reduces food wastage, and provides an admin dashboard
+          for course-wise tracking.
+        </p>
+        <p><b>Tech:</b> HTML, CSS, JavaScript, Bootstrap, Flask, MySQL</p>
+        <a href="https://github.com/RakshitaNaik25" target="_blank" class="btn" style="margin-top:15px;">View Code</a>
+      </div>
+      <div class="card">
+        <h3>SETU – Enterprise Tracking Utility</h3>
+        <p>
+          A micro-entrepreneur dashboard inspired by Dukaan and Khatabook, supporting sales,
+          expenses, inventory, customers, suppliers, and staff management with a clean, scalable UI.
+        </p>
+        <p><b>Tech:</b> HTML, CSS, Bootstrap, JavaScript</p>
+        <a href="https://github.com/RakshitaNaik25" target="_blank" class="btn" style="margin-top:15px;">View Code</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <p style="max-width: 850px; margin-bottom:25px; color: var(--text-muted); line-height:1.7;">
+      I possess a balanced skill set covering frontend development, backend logic, databases,
+      and cloud deployment. My focus is on writing clean code and building systems that scale well
+      in real-world environments.
+    </p>
+    <div class="skills">
+      <span>Python</span><span>Java</span><span>JavaScript</span>
+      <span>React</span><span>HTML5</span><span>CSS3</span><span>Bootstrap</span>
+      <span>Flask</span><span>Node.js</span><span>REST APIs</span><span>JWT</span>
+      <span>MySQL</span><span>MongoDB</span>
+      <span>AWS</span><span>Azure</span><span>Google Cloud</span><span>GitHub</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <p style="max-width: 850px; margin-bottom:25px; color: var(--text-muted); line-height:1.7;">
+      My educational background has provided me with strong foundations in computer science,
+      programming, software engineering principles, and problem-solving skills.
+    </p>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>Master of Computer Applications</h3>
+        <span>Chetan Business School, Hubballi | 2024 – Pursuing</span>
+      </div>
+      <div class="timeline-item">
+        <h3>Bachelor of Computer Applications</h3>
+        <span>Global Innovative College | CGPA 8.29 | 2021 – 2024</span>
+      </div>
+      <div class="timeline-item">
+        <h3>Senior Secondary</h3>
+        <span>Mahesh PU College | 75% | 2019 – 2021</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why Hire Me?</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>Problem Solver</h3>
+        <p>I focus on understanding real-world problems and converting them into efficient, scalable digital solutions.</p>
+      </div>
+      <div class="card">
+        <h3>Strong Full Stack Foundation</h3>
+        <p>Comfortable working across frontend, backend, databases, and cloud platforms.</p>
+      </div>
+      <div class="card">
+        <h3>UI/UX Oriented</h3>
+        <p>I prioritize clean design, usability, and smooth user experiences in every project.</p>
+      </div>
+      <div class="card">
+        <h3>Team Player</h3>
+        <p>Experience in hackathons, teamwork, and leadership through academics and sports.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Achievements & Certifications</h2>
+    <p style="max-width: 850px; margin-bottom:30px; color: var(--text-muted); line-height:1.7;">
+      Alongside academics, I actively participate in competitions and certifications that enhance
+      my technical expertise, creativity, and teamwork abilities.
+    </p>
+    <div class="card-grid">
+      <div class="card">
+        <h3>Achievements</h3>
+        <p>Best in UI – UI MasterLine 2025</p>
+        <p>Inter-school & inter-college cricket tournament winner</p>
+      </div>
+      <div class="card">
+        <h3>Certifications</h3>
+        <p>Full Stack Development (Java) – Apponix Academy</p>
+        <p>AI & ML – Metvy</p>
+        <p>Full Stack Web Development – Metvy</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Rakshita R Naik</p>
+    <p style="margin-top:10px; font-size:1.2rem;">
+      <a href="https://www.linkedin.com/in/rakshita-naik-4ba074345" target="_blank">LinkedIn</a> ·
+      <a href="https://github.com/RakshitaNaik25" target="_blank">GitHub</a> ·
+      <a href="#">Instagram</a> ·
+      <a href="mailto:rakshitarnaik.cbs@gmail.com">Email</a>
+    </p>
+  </footer>
+
+  <script>
+    // Typewriter Effect
+    const roles = [
+      "MCA Student",
+      "Full Stack Developer",
+      "UI/UX Focused Engineer"
+    ];
+    let roleIndex = 0;
+    let charIndex = 0;
+    const typingElement = document.getElementById('typing');
+
+    function typeRole() {
+      if (charIndex < roles[roleIndex].length) {
+        typingElement.textContent += roles[roleIndex].charAt(charIndex);
+        charIndex++;
+        setTimeout(typeRole, 100);
+      } else {
+        setTimeout(eraseRole, 1500);
+      }
+    }
+
+    function eraseRole() {
+      if (charIndex > 0) {
+        typingElement.textContent = roles[roleIndex].substring(0, charIndex - 1);
+        charIndex--;
+        setTimeout(eraseRole, 60);
+      } else {
+        roleIndex = (roleIndex + 1) % roles.length;
+        setTimeout(typeRole, 500);
+      }
+    }
+
+    typeRole();
+
+    // Scroll Reveal Animation
+    const sections = document.querySelectorAll('section');
+    const reveal = () => {
+      sections.forEach(section => {
+        const top = section.getBoundingClientRect().top;
+        if (top < window.innerHeight - 100) {
+          section.classList.add('show');
+        }
+      });
+    };
+
+    window.addEventListener('scroll', reveal);
+    reveal();
+  </script>
+</body>
+</html>
+
